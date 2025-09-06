@@ -1,0 +1,10 @@
+<component name="ArtifactManager">
+  <artifact name="pillars_of_fortune:jar">
+    <output-path>$PROJECT_DIR$/server/plugins</output-path>
+    <root id="root">
+      <element id="archive" name="pillars_of_fortune.jar">
+        <element id="module-output" name="pillars_of_fortune" />
+      </element>
+    </root>
+  </artifact>
+</component>

@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "24a1671d-6e32-4fb4-b704-786cc443a670",
+    "name": "QuLusche",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "1603e7b6-c37f-4580-920e-3a8f2eca98c0",
+    "name": "QuLuscher",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  }
+]

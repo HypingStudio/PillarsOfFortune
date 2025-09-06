@@ -1,0 +1,135 @@
+[15:36:23] [ServerMain/INFO]: [bootstrap] Running Java 24 (OpenJDK 64-Bit Server VM 24.0.2+12-FR; Amazon.com Inc. Corretto-24.0.2.12.1) on Mac OS X 15.5 (aarch64)
+[15:36:23] [ServerMain/INFO]: [bootstrap] Loading Folia 1.21.4-DEV-custom/hyping-1.21.4-hardfork@d69d2a2 (1970-01-01T00:00:00Z) for Minecraft 1.21.4
+[15:36:24] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[15:36:24] [ServerMain/INFO]: [PluginInitializerManager] Initialized 1 plugin
+[15:36:24] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
+ - pillars_of_fortune (0.1)
+[15:36:26] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[15:36:26] [ServerMain/INFO]: Found new data pack file/bukkit, loading it automatically
+[15:36:26] [ServerMain/INFO]: Found new data pack paper, loading it automatically
+[15:36:27] [ServerMain/INFO]: No existing world data, creating new world
+[15:36:27] [ServerMain/INFO]: Loaded 1370 recipes
+[15:36:27] [ServerMain/INFO]: Loaded 1481 advancements
+[15:36:27] [ServerMain/INFO]: [MCTypeRegistry] Initialising converters for DataConverter...
+[15:36:27] [ServerMain/INFO]: [MCTypeRegistry] Finished initialising converters for DataConverter in 137,0ms
+[15:36:27] [Server thread/INFO]: Starting minecraft server version 1.21.4
+[15:36:27] [Server thread/INFO]: Loading properties
+[15:36:27] [Server thread/INFO]: This server is running HypingServer version git-HypingServer-d69d2a2 (Implementing API version 1.21.4-R0.1-SNAPSHOT)
+[15:36:27] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[15:36:27] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[15:36:27] [Server thread/INFO]: Using 4 threads for Netty based IO
+[15:36:28] [Server thread/INFO]: [MoonriseCommon] Paper is using 2 worker threads, 1 I/O threads
+[15:36:28] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using population gen parallelism: true
+[15:36:28] [Server thread/INFO]: [io.papermc.paper.threadedregions.TickRegions] Regionised ticking is enabled with 1 tick threads
+[15:36:28] [Server thread/INFO]: Default game type: SURVIVAL
+[15:36:28] [Server thread/INFO]: Generating keypair
+[15:36:28] [Server thread/INFO]: Starting Minecraft server on *:25565
+[15:36:28] [Server thread/INFO]: Using default channel type
+[15:36:28] [Server thread/INFO]: Paper: Using libdeflate (macOS ARM64 / Apple Silicon) compression from Velocity.
+[15:36:28] [Server thread/INFO]: Paper: Using native (macOS ARM64 / Apple Silicon) cipher from Velocity.
+[15:36:29] [Server thread/INFO]: [pillars_of_fortune] Loading server plugin pillars_of_fortune v0.1
+[15:36:29] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[15:36:29] [Server thread/INFO]: [pillars_of_fortune] Enabling pillars_of_fortune v0.1
+[15:36:29] [Server thread/INFO]: [pillars_of_fortune] The plugin 'Pillars Of Fortune' made by QuLusche is enabled!
+[15:36:29] [Server thread/INFO]: Plugins enabled: 1 in 18ms - phase: STARTUP
+[15:36:29] [Server thread/INFO]:  - Plugin pillars_of_fortune v0.1 took 18ms to enable
+[15:36:29] [Server thread/INFO]: Preparing level "world"
+[15:36:29] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[15:36:29] [Server thread/INFO]: Time elapsed: 3 ms
+[15:36:29] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[15:36:29] [Server thread/INFO]: Time elapsed: 0 ms
+[15:36:29] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[15:36:29] [Server thread/INFO]: Time elapsed: 0 ms
+[15:36:29] [Server thread/INFO]: Plugins enabled: 0 in 0ms - phase: POSTWORLD
+[15:36:29] [Server thread/INFO]: [spark] The spark plugin has been preferred but was not loaded. The bundled spark profiler will enabled instead.
+[15:36:29] [Server thread/INFO]: [spark] The spark profiler will not be enabled because it is currently disabled in the configuration.
+[15:36:29] [Server thread/INFO]: Done preparing level "world" (0.371s)
+[15:36:29] [Server thread/INFO]: Done (6.824s)! For help, type "help"
+[15:36:29] [Region Scheduler Thread #0/INFO]: Initialising world 'world' before it can be ticked...
+[15:36:30] [Region Scheduler Thread #0/INFO]: Initialised world 'world'
+[15:36:30] [Region Scheduler Thread #0/INFO]: Initialising world 'world_nether' before it can be ticked...
+[15:36:31] [Region Scheduler Thread #0/INFO]: Initialised world 'world_nether'
+[15:36:31] [Region Scheduler Thread #0/INFO]: Initialising world 'world_the_end' before it can be ticked...
+[15:36:31] [Region Scheduler Thread #0/INFO]: Initialised world 'world_the_end'
+[15:36:38] [User Authenticator #0/INFO]: UUID of player QuLuscher is 1603e7b6-c37f-4580-920e-3a8f2eca98c0
+[15:36:39] [Region Scheduler Thread #0/INFO]: QuLuscher[/192.168.1.9:49356] logged in with entity id 29 at ([world]-14.5, 164.0, 3.5)
+[15:36:47] [User Authenticator #0/INFO]: UUID of player QuLusche is 24a1671d-6e32-4fb4-b704-786cc443a670
+[15:36:48] [Region Scheduler Thread #0/INFO]: QuLusche[/192.168.1.9:49361] logged in with entity id 30 at ([world]4.5, 164.0, -9.5)
+[15:36:54] [Region Scheduler Thread #0/INFO]: QuLuscher issued server command: /start
+[15:36:54] [Region Scheduler Thread #0/INFO]: [pillars_of_fortune] Starting game...
+[15:36:54] [Region Scheduler Thread #0/INFO]: [pillars_of_fortune] Game started with 2 players.
+[15:36:54] [Region Scheduler Thread #0/INFO]: La partie commence, bonne chance a tous !
+[15:36:58] [Region Scheduler Thread #0/INFO]: QuLuscher issued server command: /gamemode creative
+[15:36:59] [Region Scheduler Thread #0/INFO]: [QuLuscher: Set own game mode to Creative Mode]
+[15:37:11] [Region Scheduler Thread #0/INFO]: QuLuscher issued server command: /gamemode survival
+[15:37:11] [Region Scheduler Thread #0/INFO]: [QuLuscher: Set own game mode to Survival Mode]
+[15:37:23] [Region Scheduler Thread #0/WARN]: [pillars_of_fortune] Player QuLuscher has been killed by VOID
+[15:37:23] [Region Scheduler Thread #0/INFO]: QuLuscher est mort par void
+[15:37:23] [Region Scheduler Thread #0/INFO]: Add win to 24a1671d-6e32-4fb4-b704-786cc443a670. Total wins: 1
+[15:37:23] [Region Scheduler Thread #0/INFO]: Add win to 24a1671d-6e32-4fb4-b704-786cc443a670. Total wins: 2
+[15:37:23] [Region Scheduler Thread #0/INFO]: [pillars_of_fortune] Game ended. Reason: ALL_PLAYERS_DEAD
+[15:37:38] [Region Scheduler Thread #0/INFO]: QuLuscher issued server command: /topstats
+[15:37:38] [Region Scheduler Thread #0/INFO]: Get total score for 1603e7b6-c37f-4580-920e-3a8f2eca98c0: 0
+[15:37:38] [Region Scheduler Thread #0/INFO]: Get total score for 24a1671d-6e32-4fb4-b704-786cc443a670: 20
+[15:37:38] [Region Scheduler Thread #0/INFO]: Get total score for 24a1671d-6e32-4fb4-b704-786cc443a670: 20
+[15:37:38] [Region Scheduler Thread #0/INFO]: Get total score for 1603e7b6-c37f-4580-920e-3a8f2eca98c0: 0
+[15:38:37] [Region Scheduler Thread #0/INFO]: Stopping the server
+[15:38:37] [Region shutdown thread/INFO]: [RegionShutdownThread] Awaiting scheduler termination for 60s...
+[15:38:37] [Region shutdown thread/INFO]: [RegionShutdownThread] Scheduler halted
+[15:38:37] [Region shutdown thread/INFO]: Stopping server
+[15:38:37] [Region shutdown thread/INFO]: [pillars_of_fortune] Disabling pillars_of_fortune v0.1
+[15:38:37] [Region shutdown thread/INFO]: [pillars_of_fortune] The plugin 'Pillars Of Fortune' made by QuLusche is disabled!
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Halting chunk systems...
+[15:38:38] [Region shutdown thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
+[15:38:38] [Region shutdown thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
+[15:38:38] [Region shutdown thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
+[15:38:38] [Region shutdown thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
+[15:38:38] [Region shutdown thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
+[15:38:38] [Region shutdown thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Halted chunk systems
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Finishing pending teleports...
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Finished pending teleports
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Saving all worlds
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Saving world data for world 'world'
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Closing player inventories...
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Closed player inventories
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Saving chunks...
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Saving chunks around region around chunk [0, 0] in world 'world'
+[15:38:38] [Region shutdown thread/INFO]: [ChunkHolderManager] Saved 2115 block chunks, 776 entity chunks, 0 poi chunks in world 'world' in 0,58s
+[15:38:38] [Region shutdown thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world'
+[15:38:38] [Region shutdown thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world'
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Saved chunks
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Saving level data...
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Saved level data
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Saved world data for world 'world'
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Saving world data for world 'world_nether'
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Closing player inventories...
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Closed player inventories
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Saving chunks...
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Saving chunks around region around chunk [0, 0] in world 'world_nether'
+[15:38:38] [Region shutdown thread/INFO]: [ChunkHolderManager] Saved 841 block chunks, 49 entity chunks, 0 poi chunks in world 'world_nether' in 0,17s
+[15:38:38] [Region shutdown thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_nether'
+[15:38:38] [Region shutdown thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_nether'
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Saved chunks
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Saving level data...
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Saved level data
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Saved world data for world 'world_nether'
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Saving world data for world 'world_the_end'
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Closing player inventories...
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Closed player inventories
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Saving chunks...
+[15:38:38] [Region shutdown thread/INFO]: [RegionShutdownThread] Saving chunks around region around chunk [0, 0] in world 'world_the_end'
+[15:38:39] [Region shutdown thread/INFO]: [ChunkHolderManager] Saved 841 block chunks, 49 entity chunks, 0 poi chunks in world 'world_the_end' in 0,14s
+[15:38:39] [Region shutdown thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_the_end'
+[15:38:39] [Region shutdown thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_the_end'
+[15:38:39] [Region shutdown thread/INFO]: [RegionShutdownThread] Saved chunks
+[15:38:39] [Region shutdown thread/INFO]: [RegionShutdownThread] Saving level data...
+[15:38:39] [Region shutdown thread/INFO]: [RegionShutdownThread] Saved level data
+[15:38:39] [Region shutdown thread/INFO]: [RegionShutdownThread] Saved world data for world 'world_the_end'
+[15:38:39] [Region shutdown thread/INFO]: [RegionShutdownThread] Saved all worlds
+[15:38:39] [Region shutdown thread/INFO]: [RegionShutdownThread] Saving all player data...
+[15:38:39] [Region shutdown thread/INFO]: [RegionShutdownThread] Saved all player data
+[15:38:39] [Region shutdown thread/INFO]: Waiting for I/O tasks to complete...
+[15:38:39] [Region shutdown thread/INFO]: All I/O tasks to complete
+[15:38:39] [Region shutdown thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[15:38:39] [Region shutdown thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
