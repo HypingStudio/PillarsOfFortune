@@ -63,29 +63,31 @@ public class Game {
 		);
 
 		for (Player player : players) {
-			if (!player.isOnline()) break;
+			Main.getInstance().getFoliaLib().getScheduler().runAtEntityLater(player, () -> {
+				if (!player.isOnline()) return;
 
-			alivePlayers.add(player);
+				alivePlayers.add(player);
 
-			Location pillarLocation = pillars.get(random.nextInt(pillars.size()));
-			pillars.remove(pillarLocation);
+				Location pillarLocation = pillars.get(random.nextInt(pillars.size()));
+				pillars.remove(pillarLocation);
 
-			player.setGameMode(GameMode.SURVIVAL);
-			player.getInventory().clear();
-			player.setHealth(20);
-			player.setFoodLevel(20);
-			player.setCollidable(true);
-			player.setInvulnerable(false);
+				player.setGameMode(GameMode.SURVIVAL);
+				player.getInventory().clear();
+				player.setHealth(20);
+				player.setFoodLevel(20);
+				player.setCollidable(true);
+				player.setInvulnerable(false);
 
-			player.getScheduler().run(plugin, task -> {
-				player.getInventory().addItem(new ItemStack(Material.COOKED_BEEF));
-				player.getInventory().addItem(new ItemStack(Material.COOKED_BEEF));
-				player.getInventory().addItem(new ItemStack(Material.COOKED_BEEF));
-			}, null);
+//				player.getScheduler().run(plugin, task -> {
+					player.getInventory().addItem(new ItemStack(Material.COOKED_BEEF));
+					player.getInventory().addItem(new ItemStack(Material.COOKED_BEEF));
+					player.getInventory().addItem(new ItemStack(Material.COOKED_BEEF));
+//				}, null);
 
-			player.teleportAsync(pillarLocation.clone().add(0.5, 33, 0.5));
+				player.teleportAsync(pillarLocation.clone().add(0.5, 33, 0.5));
 
-			player.sendMessage("La partie commence ! Bonne chance !");
+				player.sendMessage("La partie commence ! Bonne chance !");
+			},1L);
 		}
 
 		this.status = GameStatus.IN_PROGRESS;
@@ -110,22 +112,27 @@ public class Game {
 
 		Location spawnLocation = location.clone();
 		spawnLocation.setY(170);
-		spawnLocation = spawnLocation.add(0.5, 0, 0.5);
+		spawnLocation.add(0.5, 0, 0.5);
 
 		for (Player player : Bukkit.getOnlinePlayers()) {
+			Main.getInstance().getFoliaLib().getScheduler().runAtEntityLater(player, () -> {
 
-			if (player.getGameMode() == GameMode.SURVIVAL) {
-				player.getInventory().clear();
-				player.setCollidable(false);
-				player.teleportAsync(spawnLocation);
+				if (player.getGameMode() == GameMode.SURVIVAL) {
+					player.getInventory().clear();
+					player.setCollidable(false);
+					player.teleportAsync(spawnLocation);
 
-				player.getInventory().clear();
-				player.setCollidable(true);
+					// Try again to be sure?
+					Main.getInstance().getFoliaLib().getScheduler().runAtEntityLater(player, () -> {
+						player.getInventory().clear();
+						player.setCollidable(true);
 
-				player.teleportAsync(spawnLocation);
-			}
+						player.teleportAsync(spawnLocation);
+					}, 1L);
+				}
 
-			player.sendMessage(ChatColor.GREEN+alivePlayers.getFirst().getName() + " a gagné la partie !");
+				player.sendMessage(ChatColor.GREEN + alivePlayers.getFirst().getName() + " a gagné la partie !");
+			}, 1L);
 		}
 
 		PlayerStats.getPlayerStats(alivePlayers.getFirst().getUniqueId()).addWin();
@@ -167,9 +174,12 @@ public class Game {
 		if (alivePlayers.contains(player)) {
 			alivePlayers.remove(player);
 			deadPlayers.add(player);
-			player.setCollidable(true);
-			player.getInventory().clear();
-			player.teleportAsync(location.clone().add(0.5,  168, 0.5));
+
+			Main.getInstance().getFoliaLib().getScheduler().runAtEntityLater(player, () -> {
+				player.setCollidable(true);
+				player.getInventory().clear();
+				player.teleportAsync(location.clone().add(0.5, 168, 0.5));
+			}, 1L);
 		}
 
 		if (alivePlayers.size() <= 1) {

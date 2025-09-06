@@ -1,5 +1,6 @@
 package fr.molequle.qulusche;
 
+import com.tcoded.folialib.FoliaLib;
 import fr.molequle.qulusche.commands.StartCommand;
 import fr.molequle.qulusche.commands.TopStatsCommand;
 import fr.molequle.qulusche.game.Game;
@@ -27,9 +28,13 @@ public final class Main extends JavaPlugin {
 	@Getter @Setter
 	private int gameNumber = 1;
 
+	@Getter
+	private FoliaLib foliaLib;
+
 	@Override
 	public void onEnable() {
 		instance = this;
+		foliaLib = new FoliaLib(this);
 
 		getServer().getPluginManager().registerEvents(new PlayerDeathListener(), this);
 		getServer().getPluginManager().registerEvents(new PlayerJoinListener(), this);
@@ -47,7 +52,7 @@ public final class Main extends JavaPlugin {
 	@Override
 	public void onDisable() {
 		instance = null;
-
+		this.foliaLib.getScheduler().cancelAllTasks();
 		getLogger().info("The plugin 'Pillars Of Fortune' made by QuLusche is disabled!");
 	}
 

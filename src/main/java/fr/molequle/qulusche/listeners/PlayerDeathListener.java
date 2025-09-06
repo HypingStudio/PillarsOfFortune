@@ -49,7 +49,9 @@ public class PlayerDeathListener implements Listener {
 
 		if (!game.getAlivePlayers().contains(player)) {
 			if (event.getCause() == EntityDamageEvent.DamageCause.WORLD_BORDER) {
-				player.teleportAsync(game.getLocation().clone().add(0.5,  168, 0.5));
+				Main.getInstance().getFoliaLib().getScheduler().runAtEntityLater(player, () -> {
+					player.teleportAsync(game.getLocation().clone().add(0.5, 168, 0.5));
+				}, 1L);
 			}
 			event.setCancelled(true);
 			return;
